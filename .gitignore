@@ -1,0 +1,19 @@
+# IDE (PyCharm, IntelliJ, etc.)
+.idea/
+
+# Python environments
+.venv/
+venv/
+.env
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Build / distribution
+*.egg-info/
+
+# Logs
+*.log
